@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>OmarArts Academy Admission Form</title>
+ <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="box">
+<div class="titleBox">
+    <h2>🎨 OmarArts Academy Registration Form</h2>
+</div>
+
+
+<form onsubmit="return validateForm()">
+
+<label for="name">Name</label>
+<input type="text" id="name" onkeyup="checkName()">
+<span id="nameError"></span><br><br>
+
+<label for="email">Email</label>
+<input type="text" id="email" onkeyup="checkEmail()">
+<span id="emailError"></span><br><br>
+
+<label for="password">Password</label>
+<input type="password" id="password" onkeyup="checkPassword()">
+<div id="strength"></div>
+<span id="passError"></span><br><br>
+
+<label for="confirmPassword">Confirm Password</label>
+<input type="password" id="confirmPassword" onkeyup="checkConfirmPassword()">
+<span id="confirmError"></span><br><br>
+
+
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" onchange="checkDOB()">
+<span id="dobError"></span><br><br>
+
+<label for="phone">Phone Number</label>
+<input type="text" id="phone" onkeyup="checkPhone()">
+<span id="phoneError"></span><br><br>
+
+<button type="submit">Register</button>
+
+</form>
+</div>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+}
+
+.box{
+    width:520px;
+    background:white;
+    padding:20px;
+    margin:40px auto;
+}
+
+label{
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:6px;
+    margin-top:3px;
+}
+
+span{
+    color:red;
+    font-size:12px;
+}
+
+#strength{
+    font-size:12px;
+    color:green;
+}
+
+button{
+    width:100%;
+    padding:8px;
+    background:orange;
+    border:none;
+    margin-top:10px;
+}
+
+.titleBox{
+    background:#ffe0b2;     /* light orange background */
+    padding:12px;
+    text-align:center;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+.titleBox h2{
+    margin:0;
+    color:#e65100;          /* dark orange text */
+}
